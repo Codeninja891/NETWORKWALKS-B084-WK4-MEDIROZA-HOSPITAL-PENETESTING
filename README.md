@@ -228,7 +228,7 @@ The robots.txt file provides information about application paths that may be use
 
 **Evidence:**
 
-![robots.txt Analysis](1000096650.jpg)
+![robots.txt Analysis](screenshots/scanning.png)
 
 ### Step 1.7 — Directory and Resource Enumeration
 
@@ -343,7 +343,7 @@ The NetworkWalks password-cracker training platform was used during the PDF pass
 
 **Evidence:**
 
-![PDF Password Cracking](1000096649.jpg)
+![PDF Password Cracking](screenshots/passwordcracker.png)
 
 ### Step 2.6 — Document Access Validation
 
@@ -396,7 +396,7 @@ Metadata can provide useful reconnaissance information that may not be visible w
 
 **Evidence:**
 
-![PDF Metadata Extraction](1000096651.jpg)
+![PDF Metadata Extraction](screenshots/exiftool.png)
 
 ### Step 3.2 — Metadata Investigation
 
@@ -616,21 +616,6 @@ This represents the documented reference attack path, rather than a claim that e
 
 ---
 
-# 📸 11. Assessment Evidence
-
-The following screenshots document selected activities performed during the assessment.
-
-| Screenshot | Description |
-|---|---|
-| `1000096650.jpg` | robots.txt reconnaissance |
-| `1000096651.jpg` | PDF metadata extraction |
-| `1000096649.jpg` | PDF password recovery |
-| `1000096644.jpg` | Additional terminal evidence |
-
-The screenshots are included directly in this README to provide visual context for the assessment.
-
----
-
 # 🎓 12. Skills Demonstrated
 
 - Linux Command-Line Operations
@@ -672,11 +657,11 @@ A successful penetration test is not simply about finding vulnerabilities; it is
 | Project | Mediroza General Hospital Penetration Testing |
 | Organization | NetworkWalks Academy |
 | Program | Cybersecurity |
-| Batch | [Your Batch] |
+| Batch | B084 |
 | Week | 04 |
 | Assessment Type | Black-Box Web Application Penetration Test |
 | Environment | Kali Linux |
-| Prepared By | [Your Full Name] |
+| Prepared By | Murtaza Mehreyar |
 
 ---
 
