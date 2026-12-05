@@ -21,10 +21,10 @@ The primary objective is to identify security weaknesses, understand their poten
 | Assessment Type | Black-Box Penetration Test |
 | Organization | NetworkWalks Academy |
 | Program | Cybersecurity |
-| Batch | [Your Batch] |
+| Batch | B084 |
 | Project | Week 4 Capstone |
 | Testing Environment | Kali Linux |
-| Status | [In Progress / Completed] |
+| Status | Completed |
 
 ## ⚠️ Authorization & Disclaimer
 
